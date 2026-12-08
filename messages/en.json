@@ -1,0 +1,23 @@
+{
+  "common": {
+    "appName": "Core Starter",
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Try again",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "delete": "Delete"
+  },
+  "nav": {
+    "home": "Home",
+    "components": "Components",
+    "dashboard": "Dashboard",
+    "signIn": "Sign in"
+  },
+  "auth": {
+    "loginTitle": "Sign in",
+    "registerTitle": "Create an account",
+    "forgotPassword": "Forgot password?"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "common": {
+    "appName": "कोर स्टार्टर",
+    "loading": "लोड हो रहा है...",
+    "error": "कुछ गलत हो गया",
+    "retry": "पुनः प्रयास करें",
+    "cancel": "रद्द करें",
+    "confirm": "पुष्टि करें",
+    "save": "सहेजें",
+    "delete": "हटाएं"
+  },
+  "nav": {
+    "home": "होम",
+    "components": "घटक",
+    "dashboard": "डैशबोर्ड",
+    "signIn": "साइन इन"
+  },
+  "auth": {
+    "loginTitle": "साइन इन करें",
+    "registerTitle": "खाता बनाएं",
+    "forgotPassword": "पासवर्ड भूल गए?"
+  }
+}
